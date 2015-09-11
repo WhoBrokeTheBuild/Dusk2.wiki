@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family="Arial" font-size="13" width="1350" height="552">
+	<desc>UML diagram model</desc>
+	<g id="_DO1eQ1gyEeWH7tmnkVHu6g">
+		<defs>
+			<linearGradient id="greyGradient" x1="0%" y1="0%" x2="0%" y2="100%" spreadMethod="pad">
+				<stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+				<stop offset="100%" stop-color="#E5E5E5" stop-opacity="1" />
+				
+			</linearGradient>
+			<linearGradient id="packageGradient" x1="0%" y1="0%" x2="0%" y2="100%" spreadMethod="pad">
+				<stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+				<stop offset="100%" stop-color="#EFE9DE" stop-opacity="1" />
+				
+			</linearGradient>
+			
+		</defs>
+		<g id="_EQFpIDpgEDORTZfYIfu8ag">
+			<rect x="50" y="2" width="51" height="28" rx="5" ry="0" fill="url(#packageGradient)" stroke="#c2b79f" stroke-width="1" />
+			<text x="56" y="18" font-weight="bold" fill="#806221">Dusk</text>
+			<rect x="50" y="26" width="1250" height="476" rx="0" ry="0" fill="url(#packageGradient)" stroke="#c2b79f" stroke-width="1" />
+			
+		</g>
+		<g id="_bX7z0DpzEDOZDtqCHTRBEg">
+			<rect x="60" y="42" width="214" height="172" rx="5" ry="0" fill="url(#greyGradient)" stroke="#CCCCCC" stroke-width="1" />
+			<text x="167" y="60" text-anchor="middle" font-style="normal" font-weight="bold" fill="#033656">Program</text>
+			<line x1="60" y1="69" x2="274" y2="69" stroke-width="1.0" stroke="#CCCCCC" />
+			<line x1="60" y1="76" x2="274" y2="76" stroke-width="1.0" stroke="#CCCCCC" />
+			
+		</g>
+		
+	</g>
+	
+</svg>
