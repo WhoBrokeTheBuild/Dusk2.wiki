@@ -28,6 +28,12 @@
 [Full](Dusk.Logging.jpg)  
 [SVG](Dusk.Logging.svg)
 
+## Dusk::Events
+
+![Dusk::Events Class Diagram](Dusk.Events.jpg)  
+[Full](Dusk.Events.jpg)  
+[SVG](Dusk.Events.svg)
+
 ## Dusk::Timing
 
 ![Dusk::Timing Class Diagram](Dusk.Timing.jpg)  
