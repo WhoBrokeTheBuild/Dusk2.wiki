@@ -7,7 +7,7 @@ dusk_log(level, message)
 ## Graphics
 
 ```lua
-local window = Dusk.Graphics.GraphicsSystem.GetWindow()
+local window = Dusk.Graphics.GetWindow()
 ```
 
 ```lua
@@ -41,5 +41,5 @@ window:SetTitle(title)
 ## Input
 
 ```lua
-Dusk.Input.InputSystem.MapKey(inputId, key)
+Dusk.Input.MapKey(inputId, key)
 ```
