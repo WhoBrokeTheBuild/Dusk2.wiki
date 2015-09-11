@@ -1,7 +1,7 @@
 ## Logging
 
 ```lua
-dusk_log(level, message)
+Dusk.Log(level, message)
 ```
 
 ## Graphics
