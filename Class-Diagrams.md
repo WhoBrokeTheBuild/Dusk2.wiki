@@ -1,23 +1,35 @@
 ## Dusk
 
-![Dusk Class Diagram](Dusk.jpg)
+![Dusk Class Diagram](Dusk.jpg)  
+[Full](Dusk.jpg)  
+[SVG](Dusk.svg)
 
 ## Dusk::Utility
 
-![Dusk::Utility Class Diagram](Dusk.Utility.jpg)
+![Dusk::Utility Class Diagram](Dusk.Utility.jpg)  
+[Full](Dusk.Utility.jpg)  
+[SVG](Dusk.Utility.svg)
 
 ## Dusk::Collections
 
-![Dusk::Collections Class Diagram](Dusk.Collections.jpg)
+![Dusk::Collections Class Diagram](Dusk.Collections.jpg)  
+[Full](Dusk.Collections.jpg)  
+[SVG](Dusk.Collections.svg)
 
 ## Dusk::Tracking
 
-![Dusk::Tracking Class Diagram](Dusk.Tracking.jpg)
+![Dusk::Tracking Class Diagram](Dusk.Tracking.jpg)  
+[Full](Dusk.Tracking.jpg)  
+[SVG](Dusk.Tracking.svg)
 
 ## Dusk::Logging
 
-![Dusk::Logging Class Diagram](Dusk.Logging.jpg)
+![Dusk::Logging Class Diagram](Dusk.Logging.jpg)  
+[Full](Dusk.Logging.jpg)  
+[SVG](Dusk.Logging.svg)
 
 ## Dusk::Timing
 
-![Dusk::Timing Class Diagram](Dusk.Timing.jpg)
+![Dusk::Timing Class Diagram](Dusk.Timing.jpg)  
+[Full](Dusk.Timing.jpg)  
+[SVG](Dusk.Timing.svg)
