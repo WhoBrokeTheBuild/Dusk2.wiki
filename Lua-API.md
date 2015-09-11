@@ -101,5 +101,5 @@ Dusk.Input.GetMappedMouseButton(inputId)
 
 -- Example
 
-local button = Dusk.Input.GetMappedMouseButton("jump")
+local button = Dusk.Input.GetMappedMouseButton("fire")
 ```
