@@ -1,6 +1,6 @@
 # Dusk
 
-![](https://github.com/WhoBrokeTheBuild/Dusk2/wiki/Dusk.svg)
+![](Dusk.jpg)
 
 # Dusk.Utility
 
