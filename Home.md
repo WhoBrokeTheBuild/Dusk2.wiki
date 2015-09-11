@@ -1,1 +1,1 @@
-[Class Diagrams](ClassDiagrams.md)
+[Class Diagrams](Class Diagrams.md)
