@@ -77,5 +77,5 @@ Dusk.Input.MapKey(inputId, key)
 
 -- Example
 
-Dusk.Input.MapKey("jump", Keys.SPACE)
+Dusk.Input.MapKey("jump", Dusk.Input.Keys.SPACE)
 ```
