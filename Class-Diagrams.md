@@ -45,3 +45,7 @@
 ## Dusk::Graphics
 
 ## Dusk::Input
+
+![Dusk::Input Class Diagram](Dusk.Input.jpg)  
+[Full](Dusk.Input.jpg)  
+[SVG](Dusk.Input.svg)
