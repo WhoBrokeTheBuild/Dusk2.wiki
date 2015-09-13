@@ -12,10 +12,6 @@
 
 ## Dusk::Collections
 
-![Dusk::Collections Class Diagram](Dusk.Collections.jpg)  
-[Full](Dusk.Collections.jpg)  
-[SVG](Dusk.Collections.svg)
-
 ## Dusk::Tracking
 
 ![Dusk::Tracking Class Diagram](Dusk.Tracking.jpg)  
