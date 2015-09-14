@@ -8,6 +8,36 @@ DuskLog(level, message)
 DuskLog("info", "Logging message from Lua!")
 ```
 
+## Events
+
+```lua
+local eventDisp = Dusk.Events.IEventDispatcher()
+```
+
+```lua
+eventDisp:AddEventListener(eventId, callback)
+
+-- Example
+
+local prog = Dusk.GetProgram()
+
+function onUpdate(timeInfo) end
+
+prog:AddEventListener(prog.EVT_UPDATE, "onUpdate")
+```
+
+```lua
+eventDisp:RemoveEventListener(eventId, callback)
+
+-- Example
+
+local prog = Dusk.GetProgram()
+
+function onUpdate(timeInfo) end
+
+prog:RemoveEventListener(prog.EVT_UPDATE, "onUpdate")
+```
+
 ## Graphics
 
 ```lua
@@ -71,6 +101,22 @@ window:SetTitle("Window Title")
 ```
 
 ## Input
+
+```lua
+local inputSys = Dusk.Input.GetInputSystem()
+```
+
+```lua
+--- Events
+inputSys.EVT_KEY_PRESS
+inputSys.EVT_KEY_RELEASE
+inputSys.EVT_MOUSE_MOVE
+inputSys.EVT_MOUSE_SCROLL
+inputSys.EVT_MOUSE_BUTTON_PRESS
+inputSys.EVT_MOUSE_BUTTON_RELEASE
+inputSys.EVT_MAPPED_INPUT_PRESS
+inputSys.EVT_MAPPED_INPUT_RELEASE
+```
 
 ```lua
 Dusk.Input.MapKey(inputId, key)
